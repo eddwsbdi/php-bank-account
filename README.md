@@ -16,6 +16,14 @@ Choose: 1
 Amount: 3900
 Deposited 3,900.00
 
-
+=== Bank Account ===
+1. Deposit
+2. Withdraw
+3. Show balance
+4. Transaction history
+5. Quit
+Choose: 2
+Amount: 400
+Withdrew 400.00
 
 ```

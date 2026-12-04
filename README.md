@@ -45,4 +45,13 @@ Choose: 4
 1. Deposit   +3900.00
 2. Withdraw  -400.00
 
+=== Bank Account ===
+1. Deposit
+2. Withdraw
+3. Show balance
+4. Transaction history
+5. Quit
+Choose: 5
+Goodbye!
+
 ```

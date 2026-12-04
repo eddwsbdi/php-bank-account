@@ -1,5 +1,6 @@
-<?php
 // Bank Account Program in PHP
+
+<?php
 
 class BankAccount
 {
